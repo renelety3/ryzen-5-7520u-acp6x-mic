@@ -151,3 +151,10 @@ Disable/remove `ACPCapture.kext`, `ACPProbe.kext`, `ACPMicPlugin.driver`, restor
 ## Credits / upstream
 
 Based on MIT-licensed [Game-5040/acp6x-pdm-macos](https://github.com/Game-5040/acp6x-pdm-macos), sanitized for **Ryzen 5 7520U** + macOS Sequoia. Upstream testing is on other AMD ACP6x Ryzen laptops; upstream credits Linux `snd_pci_acp6x`, `dmic-codec`, `acp6x-omen-dkms`, `ps-pdm-dma`, LatSOFAudio, CmlSOFAudio, related HAL/kext examples.
+
+## Contributors
+
+- `renelety3`
+- `OpenCode`
+
+See [`CONTRIBUTORS.md`](CONTRIBUTORS.md).
