@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.o
+*.tmp
+*.log
+build/
+backups/
+__pycache__
